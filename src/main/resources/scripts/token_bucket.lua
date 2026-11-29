@@ -1,4 +1,4 @@
--- KEYS[1] = quota:{apiKey}
+-- KEYS[1] = quota:tenant:{id}
 -- ARGV[1] = capacity   ARGV[2] = refillPerSec ARGV[3] = ttlSeconds
 -- returns {allowed(0|1), remainingWholeTokens, retryAfterSeconds}
 
